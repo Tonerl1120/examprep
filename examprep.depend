@@ -19,3 +19,46 @@
 	<iostream>
 	<stdlib.h>
 
+1780474239 source:c:\users\anton\desktop\obj prep\examprep\src\plainfield.cpp
+	"PlainField.h"
+
+1780474239 c:\users\anton\desktop\obj prep\examprep\include\plainfield.h
+	<Field.h>
+
+1780481364 c:\users\anton\desktop\obj prep\examprep\include\field.h
+	<iostream>
+	<stdlib.h>
+
+1780482365 source:c:\users\anton\desktop\obj prep\examprep\src\recurringfield.cpp
+	"RecurringField.h"
+
+1780481380 c:\users\anton\desktop\obj prep\examprep\include\recurringfield.h
+	<cstdlib>
+	<Field.h>
+
+1780482365 source:c:\users\anton\desktop\obj prep\examprep\main.cpp
+	<iostream>
+	<stdlib.h>
+	<time.h>
+	"World.h"
+	"field.h"
+	<cstdlib>
+
+1780477960 c:\users\anton\desktop\obj prep\examprep\include\world.h
+	<vector>
+	<Field.h>
+
+1780481380 source:c:\users\anton\desktop\obj prep\examprep\src\field.cpp
+	"Field.h"
+	<iostream>
+	<stdlib.h>
+
+1780483595 source:c:\users\anton\desktop\obj prep\examprep\src\world.cpp
+	"World.h"
+	"vector"
+	"RecurringField.h"
+	"PlainField.h"
+	<cstdlib>
+	<stdexcept>
+	<iostream>
+

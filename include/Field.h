@@ -12,7 +12,9 @@ class Field
         virtual ~Field();
         void displayField();
         int getPoints();
+        void setPoints(int newPoints);
         virtual bool execute() = 0;
+        char getChar();
 
     protected:
         int points;   //The remaining points of the field
